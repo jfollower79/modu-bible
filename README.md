@@ -49,3 +49,4 @@ https://creativecommons.org/publicdomain/zero/1.0/deed.ko
 - 책별/: 책마다 하나씩 나눈 글 파일 66개
 - LICENSE: CC0 1.0 전문
 - 모두의성경_v1.1.json: 프로그램에서 쓰기 좋은 데이터 파일(책·장·절·표제)
+- 해설/: 책마다 하나씩 만든 절별 해설(번역 주·해설·관련 구절). 해설이 끝난 책부터 차례로 올립니다. 해설은 Claude(AI)가 쓰고, 해설의 기준은 제이팔로가 정했습니다. 관련 구절(TSK)은 CrossWire TSK 1.5(Treasury of Scripture Knowledge, 퍼블릭 도메인)에서 옮겼습니다.
